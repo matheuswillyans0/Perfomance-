@@ -18,7 +18,7 @@ const config: Config = {
           DEFAULT: "var(--puxada)",
           foreground: "var(--puxada-foreground)",
         },
-        // Adicione as outras variáveis conforme o seu index.css
+        // nao esquecer de Adicione outra variaveis conforme  index.css
       },
     },
   },
